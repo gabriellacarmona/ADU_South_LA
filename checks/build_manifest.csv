@@ -1,0 +1,11 @@
+"item","value","md5"
+"Full report source","adu_permit_pipeline.Rmd","8d054dab714b160150f46fe8feb7f572"
+"CPA subsection source","cpa_section.Rmd","b097db9ff10de5ee407bbc52b47e3d4a"
+"Source commit (github.com/gabriellacarmona/ADU_Permits)","1803f04",
+"Region shown","South LA",
+"Discussion report","south_la_discussion.Rmd","d50737da7989b37b8070fdcdc21fd982"
+"Discussion CPA subsection","cpa_section_discussion.Rmd","c528542f01044703e111b0093fd8bfcb"
+"Chunks copied unchanged","61",
+"Chunks with a planned edit","2",
+"Chunks added","2",
+"Chunks of the full report not carried","stage8-decision-data; dp-controls; dp-part1; dp-part2; dp-part3; dp-part4; dp-pooled-d3; dp-part5; dp-script; stage8-selection; stage8-own-change; appendix-dictionary; appendix-tracts; appendix-validation",

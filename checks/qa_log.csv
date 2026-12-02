@@ -1,0 +1,259 @@
+stage,check,expected,observed,result,reason
+0,Input paths this knit needs exist,none missing,none missing,pass,NA
+1,All six candidate CPAs found in NAME_ALF,6,6,pass,NA
+1,"Tract count, Arleta - Pacoima",29,29,pass,NA
+1,"Tract list matches the expected list, Arleta - Pacoima",identical,identical,pass,NA
+1,"Tract count, West Adams - Baldwin Hills - Leimert",50,50,pass,NA
+1,"Tract list matches the expected list, West Adams - Baldwin Hills - Leimert",identical,identical,pass,NA
+1,"Tract count, South Los Angeles",75,75,pass,NA
+1,"Tract list matches the expected list, South Los Angeles",identical,identical,pass,NA
+1,"Tract count, Southeast Los Angeles",69,69,pass,NA
+1,"Tract list matches the expected list, Southeast Los Angeles",identical,identical,pass,NA
+1,"Tract count, Northeast Los Angeles",69,69,pass,NA
+1,"Tract list matches the expected list, Northeast Los Angeles",identical,identical,pass,NA
+1,"Tract count, Boyle Heights",25,25,pass,NA
+1,"Tract list matches the expected list, Boyle Heights",identical,identical,pass,NA
+1,No tract maps to two CPAs,0,0,pass,NA
+1,Citywide tract assignment keeps every six-CPA tract in its CPA,317 of 317,317 of 317,pass,NA
+1,"CPA area, sq ft, Arleta - Pacoima","288,339,954","288,339,954",pass,NA
+1,"CPA land covered by its tracts, Arleta - Pacoima",97.0%,97.0%,pass,NA
+1,"CPA area, sq ft, West Adams - Baldwin Hills - Leimert","357,780,645","357,780,645",pass,NA
+1,"CPA land covered by its tracts, West Adams - Baldwin Hills - Leimert",99.7%,99.7%,pass,NA
+1,"CPA area, sq ft, South Los Angeles","439,391,462","439,391,462",pass,NA
+1,"CPA land covered by its tracts, South Los Angeles",99.6%,99.6%,pass,NA
+1,"CPA area, sq ft, Southeast Los Angeles","423,934,564","423,934,564",pass,NA
+1,"CPA land covered by its tracts, Southeast Los Angeles",99.3%,99.3%,pass,NA
+1,"CPA area, sq ft, Northeast Los Angeles","682,952,609","682,952,609",pass,NA
+1,"CPA land covered by its tracts, Northeast Los Angeles",99.0%,99.0%,pass,NA
+1,"CPA area, sq ft, Boyle Heights","166,702,166","166,702,166",pass,NA
+1,"CPA land covered by its tracts, Boyle Heights",97.0%,97.0%,pass,NA
+2,Six-CPA parcels without a CPA,0,0,pass,NA
+2,Land use classes sum to total parcels,"805,856","805,856",pass,NA
+2,R-I parcels outside both multi-family rules,0,0,pass,NA
+2,"R-I parcels in the six CPAs coded as manufactured homes or parks (07, 09), counted as 5+ units",15,15,pass,NA
+2,Duplicate AINs in the 2026 roll,0,0,pass,NA
+2,Six-CPA parcels,"200,524","200,524",pass,NA
+2,"Six-CPA parcels with no 2026 roll record (to Other, listed here)",213,213,pass,NA
+2,"Lot area vs Shape_Area, largest gap in six CPAs (sq ft)",< 400,399.8,pass,NA
+2,City parcels on the roll typed SFR,"471,066","471,066",pass,NA
+2,City parcels on the roll typed CND,"128,620","128,620",pass,NA
+2,City parcels on the roll typed R-I,"112,573","112,573",pass,NA
+2,City parcels on the roll typed C/I,"50,406","50,406",pass,NA
+2,City parcels on the roll typed VAC,"30,697","30,697",pass,NA
+2,City parcels on the roll typed OTH,"12,539","12,539",pass,NA
+2,"Land use test table, Arleta - Pacoima (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","17,418 / 13,622 / 13,305 / 505 / 86 / 1,881 / 289 / 1,121","17,418 / 13,622 / 13,305 / 505 / 86 / 1,881 / 289 / 1,121",pass,NA
+2,"Land use test table, West Adams - Baldwin Hills - Leimert (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","34,500 / 21,170 / 19,305 / 8,627 / 2,369 / 1,415 / 556 / 2,732","34,500 / 21,170 / 19,305 / 8,627 / 2,369 / 1,415 / 557 / 2,731",explained,"The target used the roll's City parcels only (218 without a record); repeated that way, it reproduces exactly. The full roll matches 5 more six-CPA parcels."
+2,"Land use test table, South Los Angeles (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","42,828 / 24,017 / 20,278 / 13,812 / 2,458 / 269 / 882 / 3,848","42,828 / 24,017 / 20,278 / 13,812 / 2,458 / 269 / 882 / 3,848",pass,NA
+2,"Land use test table, Southeast Los Angeles (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","40,024 / 18,548 / 13,662 / 14,412 / 1,248 / 45 / 1,398 / 5,621","40,024 / 18,548 / 13,662 / 14,412 / 1,248 / 45 / 1,398 / 5,621",pass,NA
+2,"Land use test table, Northeast Los Angeles (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","54,964 / 32,232 / 26,884 / 9,702 / 1,691 / 3,115 / 5,922 / 3,993","54,964 / 32,234 / 26,886 / 9,702 / 1,691 / 3,115 / 5,923 / 3,990",explained,"The target used the roll's City parcels only (218 without a record); repeated that way, it reproduces exactly. The full roll matches 5 more six-CPA parcels."
+2,"Land use test table, Boyle Heights (parcels, SFR, SFR 4,500+, R-I, R-I code 05, CND, VAC, other)","10,790 / 3,789 / 2,683 / 4,365 / 622 / 39 / 369 / 2,228","10,790 / 3,789 / 2,683 / 4,365 / 622 / 39 / 369 / 2,228",pass,NA
+2,"Hillside-fire counts, Arleta - Pacoima (fire, fire+hillside, SFR, flagged)",13 / 13 / 0 / 13,13 / 13 / 0 / 13,pass,NA
+2,"Hillside-fire counts, West Adams - Baldwin Hills - Leimert (fire, fire+hillside, SFR, flagged)","2,133 / 2,133 / 1,529 / 2,133","2,133 / 2,133 / 1,529 / 2,133",pass,NA
+2,"Hillside-fire counts, South Los Angeles (fire, fire+hillside, SFR, flagged)",0 / 0 / 0 / 0,0 / 0 / 0 / 0,pass,NA
+2,"Hillside-fire counts, Southeast Los Angeles (fire, fire+hillside, SFR, flagged)",0 / 0 / 0 / 0,0 / 0 / 0 / 0,pass,NA
+2,"Hillside-fire counts, Northeast Los Angeles (fire, fire+hillside, SFR, flagged)","29,865 / 29,855 / 19,086 / 0","29,865 / 29,855 / 19,088 / 0",explained,Only the single-family column differs; with the roll's City parcels only (as in the target) it reproduces exactly.
+2,"Hillside-fire counts, Boyle Heights (fire, fire+hillside, SFR, flagged)",0 / 0 / 0 / 0,0 / 0 / 0 / 0,pass,NA
+3,Completed + in progress + stalled = total (projects),"51,650","51,650",pass,NA
+3,Completed + in progress + stalled = total (units),"55,338","55,338",pass,NA
+3,Projects without a last status date (cannot be classified),0,0,pass,NA
+3,Statuses on ADU rows outside the status table (treated as open),none,none,pass,NA
+3,data_asof = max(STATUS_DATE),2026-10-31,2026-10-31,pass,NA
+3,Dates in the definitions box match stage 3 (latest status date),2026-10-31,2026-10-31,pass,NA
+0,Permit extract download date read from the file name,a date,2026-11-07,pass,NA
+3,Stalled cutoff = data_asof minus 3 years,2023-10-31,2023-10-31,pass,NA
+3,Earlier run: projects citywide (before the wording rule),"51,467","51,467",pass,NA
+3,Earlier run: units citywide (before the wording rule),"55,155","55,155",pass,NA
+3,Before and after the wording rule: projects citywide,"51,467 before","51,650 after (+183)",pass,NA
+3,Before and after the wording rule: units citywide,"55,155 before","55,338 after (+183)",pass,NA
+3,"Projects permitted 2010 to 2016, kept beside the main counts (flag / wording)",a count,564 (0 / 564),pass,NA
+3,"Hand check, Wording, issued 2010 to 2016: descriptions that create a unit",at least 95 of 100,97 of 100,pass,NA
+3,"Hand check, Wording, issued 2017 on: descriptions that create a unit",at least 95 of 100,97 of 100,pass,NA
+3,Junior ADU rows issued 2017 to 2019 (flag / wording),0 / near 0,0 / 0,pass,NA
+3,Before and after the wording rule: units completed / in progress / stalled,"39,575 / 11,812 / 3,768 before","39,747 / 11,818 / 3,773 after",pass,NA
+3,Earlier run: units completed / in progress / stalled (before the wording rule),"39,575 / 11,812 / 3,768","39,589 / 11,810 / 3,756",explained,"The target came from an earlier test computation. Completed units equal the earlier R output exactly (39,589); the <= cutoff moves the 3 units whose last status change is exactly 2023-10-31 from in progress to stalled (earlier split 39,589 / 11,813 / 3,753)."
+3,Earlier run: step 1b projects in the final table,918,918,pass,NA
+3,Earlier run: ADU-related rows issued since 2017,"65,728","65,728",pass,NA
+3,Earlier run: completed projects dated by CofO status without a date / by Finaled or CofC,"610 / 1,357","610 / 1,336",explained,"The target counted each project's own permit chain. Step 2b merges duplicate chains, and in 23 merged projects the merged chain has a different completion basis (a CofO date on the other chain, or completion only on the other chain); the gap is within those."
+3,Earlier run: projects dated by issue date because SUBMITTED_DATE is blank,56,56,pass,NA
+3,Earlier run: projects submitted before 2017,224,224,pass,NA
+4,"Grandfathered ADUs: one row per parcel, none on a parcel with a permitted ADU",387,387,pass,NA
+4,"Saved ADU file (data/derived/adu_projects_joined.rds) holds all three tags: LADBS permitted, older permitted, grandfathered (rows)","51,650 / 564 / 387","51,650 / 564 / 387",pass,NA
+4,"Projects matched to a parcel, citywide",>= 99%,99.97%,pass,NA
+4,Projects permitted 2010 to 2016 matched to a parcel,reported,100.00%,pass,NA
+4,"Earlier run: step 1, permit APN = parcel AIN (projects)","50,922","50,918",explained,The target matched permit APNs against every County AIN; this build matches City parcels only (interior point in a City CPA). 4 projects carry the APN of a County parcel outside the City and are placed by the later steps.
+4,"Earlier run: step 2, City PIN (projects)",419,418,explained,The target accepted any County AIN as the PIN's BPP; this build accepts City parcels only. 1 project(s) reach a BPP that is a County parcel outside the City table and are placed by coordinates instead.
+4,Six-CPA projects with coordinates that no step places,0,0,pass,NA
+4,Projects whose parcel CPA differs from the permit CPA text,reported,27 (0.05%),pass,NA
+4,"Earlier run: Grandfathered ADUs, six CPAs (18 / 16 / 13 / 28 / 17 / 3)",95,100 (18 / 17 / 15 / 29 / 18 / 3),explained,"The target came from a test that also removed tagged parcels containing the point of a project already placed by APN or PIN; stage 4 uses coordinates only for projects the first two steps miss,. Removing those 5 parcels here reproduces the target exactly."
+4,"Earlier run: Grandfathered ADUs, citywide",503,517,explained,"The target came from a test that also removed tagged parcels containing the point of a project already placed by APN or PIN; stage 4 uses coordinates only for projects the first two steps miss,. Removing those 21 parcels here gives 496; the remaining difference of 7 comes from the universe (the target used the roll's City parcels, this build uses parcel polygons in City CPAs)."
+4,"Before and after the wording rule: Grandfathered ADUs, citywide",517 before,387 after (130 now tied to a permit found by wording),pass,NA
+4,"Before and after the wording rule: Grandfathered ADUs, six CPAs",100 before,86 after (12 / 16 / 12 / 28 / 15 / 3),pass,NA
+4,Earlier run: SFR parcels coded 6 with a permitted project,96.7%,96.6%,explained,Follows from the older-ADU count above.
+4,Filtering log: the last row equals LADBS permitted + older permitted + grandfathered ADUs,"52,601","52,601",pass,NA
+4,"ADUs by tag: tags sum to all ADU units, citywide","56,289","56,289",pass,NA
+4,"Earlier run: ADU units by permit CPA text, six CPAs","2,009 / 2,972 / 3,440 / 2,283 / 3,032 / 499","2,009 / 2,972 / 3,440 / 2,283 / 3,032 / 499",pass,NA
+4,"Before and after the wording rule: ADU units by permit CPA text, six CPAs","2,009 / 2,972 / 3,440 / 2,283 / 3,032 / 499 before","2,020 / 2,972 / 3,446 / 2,284 / 3,038 / 500 after",pass,NA
+5,Crosswalk tracts missing from the ACS pull,0,0,pass,NA
+5,Requested ACS variables missing from the pull,none,none,pass,NA
+5,Household identity: B25038_001 = B25003_001 = B11001_001 = B17017_001 = DP04_0002 in every tract,0 tracts differ,0 tracts differ,pass,NA
+5,"Earlier run: households / owner households (B25003), Arleta - Pacoima","23,453 / 14,308","23,453 / 14,308",pass,NA
+5,"Earlier run: households / owner households (B25003), West Adams - Baldwin Hills - Leimert","66,522 / 23,139","66,522 / 23,139",pass,NA
+5,"Earlier run: households / owner households (B25003), South Los Angeles","82,780 / 25,475","82,780 / 25,475",pass,NA
+5,"Earlier run: households / owner households (B25003), Southeast Los Angeles","69,469 / 19,588","69,469 / 19,588",pass,NA
+5,"Earlier run: households / owner households (B25003), Northeast Los Angeles","80,302 / 36,038","80,302 / 36,038",pass,NA
+5,"Earlier run: households / owner households (B25003), Boyle Heights","22,762 / 5,434","22,762 / 5,434",pass,NA
+5,Vacancy formulas reproduce DP04_0004 / DP04_0005 within rounding (tracts off),0 / 0,0 / 0,pass,NA
+5,"Metro median family income, B19113_001, CBSA 31080","$108,949","$108,949",pass,NA
+5,Homeownership change: no 2010 tract is assigned to two CPAs,0,0,pass,NA
+5,Homeownership change: 2010 tracts in the six CPAs missing from the 2015-2019 pull,0,0,pass,NA
+5,Homeownership change: 2020-2024 owner households by CPA equal the sum of the crosswalk tracts,6 CPAs,6 match,pass,NA
+5,Homeownership change: every crosswalk tract has a tract group with both periods,0 missing,0,pass,NA
+5,Homeownership change: crosswalk tracts compared one-to-one / as part of a split or merged group,reported,263 / 54,pass,NA
+5,"Homeownership change: owner households summed over tract groups equal the tract sums, both periods","1,567,983 / 1,518,136","1,567,983 / 1,518,136",pass,NA
+6,Every crosswalk tract has a class or an insufficient-data flag,317,317,pass,NA
+6,"Tracts with insufficient data (expected 9800.21, 2218.10, 2247.02, 2372.02)",4,"4 (9800.21, 2218.10, 2247.02, 2372.02)",pass,NA
+6,City tracts missing from the ACS pull,0,0,pass,NA
+6,Citywide classification matches the six-CPA classification tract by tract,317 of 317,317 of 317,pass,NA
+6,Embedded basemap images built for the City and the six CPAs (none blank),0 blank,0 blank,pass,NA
+6,Citywide working-class map: every classifiable City tract has all three test results,0 missing,0 missing,pass,NA
+6,Citywide working-class map: failure patterns cover every other tract exactly once,505,505,pass,NA
+6,Citywide working-class map: working-class tracts in the six CPAs under each definition match the sensitivity table (rule / industry B / household-income C),260 / 212 / 246,260 / 212 / 246,pass,NA
+6,Citywide working-class map: the change categories cover every City tract exactly once,1112,1112,pass,NA
+6,Citywide working-class map has every City tract,1112,1112,pass,NA
+6,Income categories: every City tract falls in one category or is not published,1112,1112,pass,NA
+6,Venn diagram: the seven regions sum to the tracts that are not working-class (City / six CPAs),505 / 53,505 / 53,pass,NA
+6,Venn diagram: City and six-CPA totals match the write-up above,505 / 53,505 / 53,pass,NA
+7,Eligibility tiers: A >= B >= C and A >= D in every CPA; D = A where no eligible lot is in both layers,holds,holds,pass,NA
+7,"All ADUs: LADBS permitted + older permitted + grandfathered rows, citywide","52,601","52,601",pass,NA
+7,Census-Assessor gap: input paths exist,none missing,none missing,pass,NA
+7,Census-Assessor gap: block groups compared match the informality report's 2020 update,"2,641","2,641",pass,NA
+7,Census-Assessor gap: citywide net gap on the compared block groups (the standard for every total),"67,189","67,189",pass,NA
+7,"Census-Assessor gap: block-group mean and median match the Table 2 update (25.4, 8)",25.4 / 8,25.4 / 8,pass,NA
+7,"Census-Assessor gap: the 18 other block groups at least 99% inside hold the rest of the broader 69,558","2,369","2,369",pass,NA
+7,"Census-Assessor gap: 2010 block groups compared and mean / median match the replication (2,469; 25.7 / 10)","2,469; 25.7 / 10","2,469; 25.7 / 10",pass,NA
+7,Census-Assessor gap: each block group of the six CPAs' tracts carries its tract's CPA,791,791,pass,NA
+7,"Gap change: change = Census units added - Assessor units added, every tract group",950,950,pass,NA
+7,Gap change table: CPA rows plus tract groups in more than one CPA sum to the total change,578,578,pass,NA
+7,"Units by year and status: completed + in progress + stalled = units, every year, all properties and single-family only",all years,checked,pass,NA
+7,Units by property type: rows sum to the citywide total,"56,289","56,289",pass,NA
+7,CPA rankings: single-family units do not exceed all units in any CPA,34 CPAs,34 hold,pass,NA
+7,"CPA units map: units per 100 single-family parcels match the CPA standings, every CPA",34 CPAs,34 match,pass,NA
+7,CPA units map: CPA shares of City units sum to at most 100%,<= 100%,100.0%,pass,NA
+7,CPA units map: completed + in progress + stalled layers sum to all units on the map,"56,289","56,289",pass,NA
+7,CPA units map: unit counts on the map sum to the mapped CPAs' units,"56,289","56,289",pass,NA
+7,"CPA units map: single-family units per 100 single-family parcels match the single-family standings, every CPA",34 CPAs,34 match,pass,NA
+7,Gap by CPA: net gaps by CPA plus block groups outside the ranked CPAs sum to the citywide net gap,"67,189","67,189",pass,NA
+7,Gap by CPA: ADU units by CPA are the CPA map's units,"56,289","56,289",pass,NA
+7,Gap and ADUs: block groups in the five fifths plus the few-single-family group = all compared,"2,641","2,641",pass,NA
+7,Gap and ADUs: units missing from the roll sum to the citywide gross figure,"81,982","81,982",pass,NA
+7,Year-slider map: mapped projects + projects without a point = all projects,"52,601","52,601",pass,NA
+7,Year-slider map: units by issue year do not exceed the units by year table in any year,all years,18 of 18,pass,NA
+7,"Year-slider map: the working-class overlay has every City tract, with the classes of the citywide working-class map",1112 / 569,1112 / 569,pass,NA
+7,Tract map data: every crosswalk tract has homeownership-change values and an income-overlay record,317,317,pass,NA
+7,Single-family ADU units by tract: units in crosswalk tracts do not exceed all single-family units in the six CPAs,"9,442","9,418",pass,NA
+6,Working-class rule fixed before the working-class tables are built,fixed,"fixed: A + B + C (November 15, 2026)",pass,NA
+7,"Tract outline map has tracts, West Adams - Baldwin Hills - Leimert",>0,50,pass,NA
+7,"Land use summary: multi-family lots = 2–4 units + 5+ units, West Adams - Baldwin Hills - Leimert","8,627","8,627",pass,NA
+7,"Land use summary: multi-family lots = eligible (4,500 sq ft +) + under 4,500 sq ft, West Adams - Baldwin Hills - Leimert","8,627","8,627",pass,NA
+7,"Land use summary: tier totals equal single-family + multi-family rows (tiers A to D), West Adams - Baldwin Hills - Leimert",equal,checked,pass,NA
+7,"Land use summary: A >= B >= C and A >= D, West Adams - Baldwin Hills - Leimert",holds,"28,306 / 27,473 / 25,832 / 26,665",pass,NA
+7,"Land use summary: lots tier C removes equal the tier B lots flagged hillside-fire, West Adams - Baldwin Hills - Leimert","1,641","1,641",pass,NA
+7,"Land use summary: lots tier D removes equal the tier A lots in both layers, West Adams - Baldwin Hills - Leimert","1,641","1,641",pass,NA
+7,"Land use summary: lots tier C removes, expected zero outside West Adams and Arleta - Pacoima, West Adams - Baldwin Hills - Leimert",> 0,"1,641",pass,NA
+7,"Eligible lots map: lots filled under each tier equal the land use summary (A / B / C / D), West Adams - Baldwin Hills - Leimert","28,306 / 27,473 / 25,832 / 26,665","28,306 / 27,473 / 25,832 / 26,665",pass,NA
+7,"Eligible lots map has lots, West Adams - Baldwin Hills - Leimert",>0,"28,306",pass,NA
+7,"ADU units by status: completed + in progress + stalled = total units, West Adams - Baldwin Hills - Leimert","3,002","3,002",pass,NA
+7,"ADU units by status: the CPA has ADU units, West Adams - Baldwin Hills - Leimert",>0,"3,002",pass,NA
+7,"ADU units by status: single-family version adds up and does not exceed the all-property version, West Adams - Baldwin Hills - Leimert",holds,checked,pass,NA
+7,"ADUs by property type: property rows sum to the total, West Adams - Baldwin Hills - Leimert","2,574","2,574",pass,NA
+7,"ADUs by property type: single-family status columns sum to the units, West Adams - Baldwin Hills - Leimert","1,975","1,975",pass,NA
+7,"ADUs by property type: multi-family status columns sum to the units, West Adams - Baldwin Hills - Leimert",984,984,pass,NA
+7,"ADUs by property type: unit rows sum to the status table total, by status, West Adams - Baldwin Hills - Leimert","3,002 / 2,106 / 644 / 252","3,002 / 2,106 / 644 / 252",pass,NA
+7,"Cumulative charts reconciliation, single-family, West Adams - Baldwin Hills - Leimert: last bar matches the property-type table",matches,matches,pass,NA
+7,"Cumulative charts reconciliation, multi-family, West Adams - Baldwin Hills - Leimert: last bar matches the property-type table",matches,matches,pass,NA
+7,"Community profile has every measure, West Adams - Baldwin Hills - Leimert",39,39,pass,NA
+7,"Homeownership change table has every measure, West Adams - Baldwin Hills - Leimert",11,11,pass,NA
+7,"Tract maps have tracts, West Adams - Baldwin Hills - Leimert",50,50,pass,NA
+7,"Layered tract map has every tract, West Adams - Baldwin Hills - Leimert",50,50,pass,NA
+7,"Layered tract map: ADU units by tract sum to the units in the CPA's tracts, West Adams - Baldwin Hills - Leimert","3,002","3,002",pass,NA
+7,"Layered tract map: focus tracts all have both rates at 50% or more and ADU units at or above the CPA's middle tract, West Adams - Baldwin Hills - Leimert",all,checked,pass,NA
+7,"Layered tract map: single-family focus tracts have both rates at 50% or more and single-family units at or above the CPA's middle tract, West Adams - Baldwin Hills - Leimert",all,checked,pass,NA
+7,"Layered tract map: every tract has an income band or is marked not published, both measures, West Adams - Baldwin Hills - Leimert",50,50,pass,NA
+7,"Working-class tables built with the confirmed rule, West Adams - Baldwin Hills - Leimert",tracts > 0,50,pass,NA
+7,"ADUs in working-class and other tracts: single-family units do not exceed all units in any group, West Adams - Baldwin Hills - Leimert",holds,checked,pass,NA
+7,"Tract outline map has tracts, South Los Angeles",>0,75,pass,NA
+7,"Land use summary: multi-family lots = 2–4 units + 5+ units, South Los Angeles","13,812","13,812",pass,NA
+7,"Land use summary: multi-family lots = eligible (4,500 sq ft +) + under 4,500 sq ft, South Los Angeles","13,812","13,812",pass,NA
+7,"Land use summary: tier totals equal single-family + multi-family rows (tiers A to D), South Los Angeles",equal,checked,pass,NA
+7,"Land use summary: A >= B >= C and A >= D, South Los Angeles",holds,"35,108 / 33,279 / 33,279 / 35,108",pass,NA
+7,"Land use summary: lots tier C removes equal the tier B lots flagged hillside-fire, South Los Angeles",0,0,pass,NA
+7,"Land use summary: lots tier D removes equal the tier A lots in both layers, South Los Angeles",0,0,pass,NA
+7,"Land use summary: lots tier C removes, expected zero outside West Adams and Arleta - Pacoima, South Los Angeles",0,0,pass,NA
+7,"Eligible lots map: lots filled under each tier equal the land use summary (A / B / C / D), South Los Angeles","35,108 / 33,279 / 33,279 / 35,108","35,108 / 33,279 / 33,279 / 35,108",pass,NA
+7,"Eligible lots map has lots, South Los Angeles",>0,"35,108",pass,NA
+7,"ADU units by status: completed + in progress + stalled = total units, South Los Angeles","3,481","3,481",pass,NA
+7,"ADU units by status: the CPA has ADU units, South Los Angeles",>0,"3,481",pass,NA
+7,"ADU units by status: single-family version adds up and does not exceed the all-property version, South Los Angeles",holds,checked,pass,NA
+7,"ADUs by property type: property rows sum to the total, South Los Angeles","2,911","2,911",pass,NA
+7,"ADUs by property type: single-family status columns sum to the units, South Los Angeles","1,953","1,953",pass,NA
+7,"ADUs by property type: multi-family status columns sum to the units, South Los Angeles","1,392","1,392",pass,NA
+7,"ADUs by property type: unit rows sum to the status table total, by status, South Los Angeles","3,481 / 2,347 / 823 / 311","3,481 / 2,347 / 823 / 311",pass,NA
+7,"Cumulative charts reconciliation, single-family, South Los Angeles: last bar matches the property-type table",matches,matches,pass,NA
+7,"Cumulative charts reconciliation, multi-family, South Los Angeles: last bar matches the property-type table",matches,matches,pass,NA
+7,"Community profile has every measure, South Los Angeles",39,39,pass,NA
+7,"Homeownership change table has every measure, South Los Angeles",11,11,pass,NA
+7,"Tract maps have tracts, South Los Angeles",75,75,pass,NA
+7,"Layered tract map has every tract, South Los Angeles",75,75,pass,NA
+7,"Layered tract map: ADU units by tract sum to the units in the CPA's tracts, South Los Angeles","3,474","3,474",pass,NA
+7,"Layered tract map: focus tracts all have both rates at 50% or more and ADU units at or above the CPA's middle tract, South Los Angeles",all,checked,pass,NA
+7,"Layered tract map: single-family focus tracts have both rates at 50% or more and single-family units at or above the CPA's middle tract, South Los Angeles",all,checked,pass,NA
+7,"Layered tract map: every tract has an income band or is marked not published, both measures, South Los Angeles",75,75,pass,NA
+7,"Working-class tables built with the confirmed rule, South Los Angeles",tracts > 0,75,pass,NA
+7,"ADUs in working-class and other tracts: single-family units do not exceed all units in any group, South Los Angeles",holds,checked,pass,NA
+7,"Tract outline map has tracts, Southeast Los Angeles",>0,69,pass,NA
+7,"Land use summary: multi-family lots = 2–4 units + 5+ units, Southeast Los Angeles","14,412","14,412",pass,NA
+7,"Land use summary: multi-family lots = eligible (4,500 sq ft +) + under 4,500 sq ft, Southeast Los Angeles","14,412","14,412",pass,NA
+7,"Land use summary: tier totals equal single-family + multi-family rows (tiers A to D), Southeast Los Angeles",equal,checked,pass,NA
+7,"Land use summary: A >= B >= C and A >= D, Southeast Los Angeles",holds,"28,459 / 26,847 / 26,847 / 28,459",pass,NA
+7,"Land use summary: lots tier C removes equal the tier B lots flagged hillside-fire, Southeast Los Angeles",0,0,pass,NA
+7,"Land use summary: lots tier D removes equal the tier A lots in both layers, Southeast Los Angeles",0,0,pass,NA
+7,"Land use summary: lots tier C removes, expected zero outside West Adams and Arleta - Pacoima, Southeast Los Angeles",0,0,pass,NA
+7,"Eligible lots map: lots filled under each tier equal the land use summary (A / B / C / D), Southeast Los Angeles","28,459 / 26,847 / 26,847 / 28,459","28,459 / 26,847 / 26,847 / 28,459",pass,NA
+7,"Eligible lots map has lots, Southeast Los Angeles",>0,"28,459",pass,NA
+7,"ADU units by status: completed + in progress + stalled = total units, Southeast Los Angeles","2,323","2,323",pass,NA
+7,"ADU units by status: the CPA has ADU units, Southeast Los Angeles",>0,"2,323",pass,NA
+7,"ADU units by status: single-family version adds up and does not exceed the all-property version, Southeast Los Angeles",holds,checked,pass,NA
+7,"ADUs by property type: property rows sum to the total, Southeast Los Angeles","1,971","1,971",pass,NA
+7,"ADUs by property type: single-family status columns sum to the units, Southeast Los Angeles","1,210","1,210",pass,NA
+7,"ADUs by property type: multi-family status columns sum to the units, Southeast Los Angeles",998,998,pass,NA
+7,"ADUs by property type: unit rows sum to the status table total, by status, Southeast Los Angeles","2,323 / 1,503 / 647 / 173","2,323 / 1,503 / 647 / 173",pass,NA
+7,"Cumulative charts reconciliation, single-family, Southeast Los Angeles: last bar matches the property-type table",matches,matches,pass,NA
+7,"Cumulative charts reconciliation, multi-family, Southeast Los Angeles: last bar matches the property-type table",matches,matches,pass,NA
+7,"Community profile has every measure, Southeast Los Angeles",39,39,pass,NA
+7,"Homeownership change table has every measure, Southeast Los Angeles",11,11,pass,NA
+7,"Tract maps have tracts, Southeast Los Angeles",69,69,pass,NA
+7,"Layered tract map has every tract, Southeast Los Angeles",69,69,pass,NA
+7,"Layered tract map: ADU units by tract sum to the units in the CPA's tracts, Southeast Los Angeles","2,323","2,323",pass,NA
+7,"Layered tract map: focus tracts all have both rates at 50% or more and ADU units at or above the CPA's middle tract, Southeast Los Angeles",all,checked,pass,NA
+7,"Layered tract map: single-family focus tracts have both rates at 50% or more and single-family units at or above the CPA's middle tract, Southeast Los Angeles",all,checked,pass,NA
+7,"Layered tract map: every tract has an income band or is marked not published, both measures, Southeast Los Angeles",69,69,pass,NA
+7,"Working-class tables built with the confirmed rule, Southeast Los Angeles",tracts > 0,69,pass,NA
+7,"ADUs in working-class and other tracts: single-family units do not exceed all units in any group, Southeast Los Angeles",holds,checked,pass,NA
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), Arleta - Pacoima","1,502 / 327 / 180","1,503 / 326 / 180",explained,"The target came from an earlier test computation; completed units equal the earlier R output (1,503), and the <= cutoff moves 0 unit(s) to stalled."
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), West Adams - Baldwin Hills - Leimert","2,077 / 644 / 251","2,078 / 644 / 250",explained,"The target came from an earlier test computation; completed units equal the earlier R output (2,078), and the <= cutoff moves 0 unit(s) to stalled."
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), South Los Angeles","2,308 / 820 / 312","2,310 / 819 / 311",explained,"The target came from an earlier test computation; completed units equal the earlier R output (2,310), and the <= cutoff moves 1 unit(s) to stalled."
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), Southeast Los Angeles","1,460 / 650 / 173","1,461 / 650 / 172",explained,"The target came from an earlier test computation; completed units equal the earlier R output (1,461), and the <= cutoff moves 0 unit(s) to stalled."
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), Northeast Los Angeles","2,137 / 677 / 218","2,138 / 677 / 217",explained,"The target came from an earlier test computation; completed units equal the earlier R output (2,138), and the <= cutoff moves 1 unit(s) to stalled."
+7,"Earlier run: ADU units by status, by permit CPA text (completed / in progress / stalled), Boyle Heights",326 / 135 / 38,326 / 135 / 38,pass,NA
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, Arleta - Pacoima",26 / 26,29 / 29,explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units on single-family / multi-family properties, Arleta - Pacoima","1,897 / 73","1,904 / 73",explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, West Adams - Baldwin Hills - Leimert",93 / 133,93 / 134,explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units on single-family / multi-family properties, West Adams - Baldwin Hills - Leimert","1,954 / 956","1,957 / 971",explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, South Los Angeles",177 / 177,177 / 177,pass,NA
+7,"Earlier run: ADU units on single-family / multi-family properties, South Los Angeles","1,927 / 1,351","1,933 / 1,380",explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, Southeast Los Angeles",177 / 177,190 / 190,explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units on single-family / multi-family properties, Southeast Los Angeles","1,162 / 970","1,177 / 982",explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, Northeast Los Angeles",186 / 186,188 / 188,explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units on single-family / multi-family properties, Northeast Los Angeles","2,084 / 794","2,106 / 817",explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
+7,"Earlier run: ADU units outside tier B / tier C (then tiers A / B), single-family lots only, before the wording rule, Boyle Heights",37 / 37,37 / 37,pass,NA
+7,"Earlier run: ADU units on single-family / multi-family properties, Boyle Heights",209 / 260,210 / 260,explained,The target used the APN step only; restricted to APN-matched projects this build reproduces it. The PIN and coordinate steps add the rest.
