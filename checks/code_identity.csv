@@ -52,7 +52,7 @@
 "cpa_section_discussion.Rmd","chunk 1 of 15 (line 2 of cpa_section.Rmd)",21,FALSE,"identical to the full report","```{r, include=FALSE}"
 "cpa_section_discussion.Rmd","chunk 2 of 15 (line 28 of cpa_section.Rmd)",4,TRUE,"identical to the full report","```{r, results='asis'}"
 "cpa_section_discussion.Rmd","chunk 3 of 15 (line 37 of cpa_section.Rmd)",21,FALSE,"identical to the full report","```{r, fig.width=8.5, fig.height=7.5, include=FALSE}"
-"cpa_section_discussion.Rmd","chunk 4 of 15 (line 61 of cpa_section.Rmd)",57,TRUE,"identical to the full report","```{r}"
+"cpa_section_discussion.Rmd","chunk 4 of 15 (line 61 of cpa_section.Rmd)",57,TRUE,"edited: 1 line(s) differ (see section 3 of build_discussion_rmd.R)","```{r}"
 "cpa_section_discussion.Rmd","chunk 5 of 15 (line 121 of cpa_section.Rmd)",105,TRUE,"identical to the full report","```{r}"
 "cpa_section_discussion.Rmd","chunk 6 of 15 (line 231 of cpa_section.Rmd)",21,TRUE,"identical to the full report","```{r}"
 "cpa_section_discussion.Rmd","chunk 7 of 15 (line 257 of cpa_section.Rmd)",24,TRUE,"identical to the full report","```{r}"

@@ -125,6 +125,10 @@ edits <- list(
   list(file = "cpa_section.Rmd", where = "prose (ADUs)", n = 1,
        old = "See the table of ADUs by tag under [ADU identification](#adu-identification).",
        new = "The table of ADUs by tag is in the full report."),
+  # -- land use table note in each CPA section (review): the remark on the 4,000 sq ft floor's source is not carried
+  list(file = "cpa_section.Rmd", where = "chunk 4 of cpa_section.Rmd (land use summary, table note string), review", n = 1,
+       old = "the 4,000 sq ft floor was added at the team's request and has no cited source yet.",
+       new = "the 4,000 sq ft floor was added at the team's request."),
   # -- which regions the CPA loop shows, and which child file it runs
   list(file = "adu_permit_pipeline.Rmd", where = "chunk cpa-sections (which regions, which child file)", n = 1,
        old = "for (this_region in unique(focus$region)) {",
@@ -266,13 +270,16 @@ cmp_child <- do.call(rbind, lapply(seq_len(nrow(cc0)), function(k) {
   a <- body(c(child_note, C_ed), cc1, k); b <- body(C, cc0, k)
   data.frame(file = "cpa_section_discussion.Rmd", chunk = sprintf("chunk %d of %d (line %d of cpa_section.Rmd)", k, nrow(cc0), cc0$start[k]),
              lines = length(a), shown = !grepl("include=FALSE", c(child_note, C_ed)[cc1$start[k]], fixed = TRUE),
-             code = if (identical(a, b)) "identical to the full report" else "edited", header = c(child_note, C_ed)[cc1$start[k]], stringsAsFactors = FALSE)
+             code = if (identical(a, b)) "identical to the full report" else sprintf("edited: %s line(s) differ (see section 3 of build_discussion_rmd.R)", if (length(a) == length(b)) sum(a != b) else NA),
+             header = c(child_note, C_ed)[cc1$start[k]], stringsAsFactors = FALSE)
 }))
 cmp <- rbind(cmp_main, cmp_child)
 write.csv(cmp, file.path(here, "checks", "code_identity.csv"), row.names = FALSE)
 
-allowed_edited <- c("c3-shares", "cpa-sections")
-bad <- cmp$chunk[grepl("^edited", cmp$code) & !cmp$chunk %in% allowed_edited]     # no chunk of the CPA subsection may differ
+allowed_edited <- c("c3-shares", "cpa-sections", grep("^chunk 4 of ", cmp$chunk, value = TRUE))     # in the CPA subsection: the land use table note only
+bad <- cmp$chunk[grepl("^edited", cmp$code) & !cmp$chunk %in% allowed_edited]
+if (any(grepl("no cited source", c(out, C_ed), fixed = TRUE)))     # review: this remark is not carried anywhere in this version
+  stop("The remark that the 4,000 sq ft floor has no cited source is still in this version: add an edit for it in section 3.", call. = FALSE)
 if (length(bad)) stop("Chunks differ from the full report outside the planned edits: ", paste(bad, collapse = ", "), call. = FALSE)
 dropped <- setdiff(pc$label, oc$label)
 

@@ -47,6 +47,7 @@ reworded <- list(
   c("The citywide section covers every Community Plan Area. Each project is assigned to the CPA of its parcel (APN, then City PIN, then coordinates), and to the permit\u2019s CPA text only when no parcel is found. The report counts ",
     "We identified "),
   c(" This matches what Crane found for 2010: most unpermitted housing is not where ADUs get permitted, and much of it is probably subdivided apartments and houses rather than backyard units.", ""),
+  c("the 4,000 sq ft floor was added at the team\u2019s request and has no cited source yet.", "the 4,000 sq ft floor was added at the team\u2019s request."),
   c("(see [Likely unpermitted housing](#likely-unpermitted-housing-the-censusassessor-gap))",
     "(defined in the box at the top of this page; the method is in the full report)"),
   c("See the table of ADUs by tag under ADU identification.", "The table of ADUs by tag is in the full report."),
@@ -93,11 +94,13 @@ for (s in sections) {
   a <- xml_find_first(full, sprintf("//div[@id='%s']", s)); b <- xml_find_first(short, sprintf("//div[@id='%s']", s))
   # tables, cell by cell
   ta <- get_tables(a); tb <- get_tables(b)
+  ta <- lapply(ta, function(x) apply_reworded(x)$x)          # a planned wording edit can sit in a table note
+  n_rw_tab <- apply_reworded(unlist(get_tables(a)))$n
   ca <- unlist(ta); cb <- unlist(tb)
   same <- length(ta) == length(tb) && all(lengths(ta) == lengths(tb))
   n_same <- if (same) sum(ca == cb) else NA_integer_
   add(s, "tables", length(ta), length(tb), if (same) sum(vapply(seq_along(ta), function(i) identical(ta[[i]], tb[[i]]), TRUE)) else NA_integer_)
-  add(s, "table cells and captions", length(ca), length(cb), n_same)
+  add(s, "table cells and captions", length(ca), length(cb), n_same, if (n_rw_tab) sprintf("%d planned wording edit(s)", n_rw_tab) else "")
   if (!same) diffs[[length(diffs) + 1]] <- data.frame(section = s, content = "tables", full_report = paste(length(ta), "tables"), discussion_report = paste(length(tb), "tables"))
   else if (any(ca != cb)) diffs[[length(diffs) + 1]] <- data.frame(section = s, content = "table cell", full_report = ca[ca != cb], discussion_report = cb[ca != cb])
   # sentences and captions

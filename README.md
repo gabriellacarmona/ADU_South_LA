@@ -26,9 +26,9 @@ Nothing in this folder computes a number on its own.
    the full report's chunks from `adu_permit_pipeline.Rmd` and `cpa_section.Rmd`. The
    chunks that are not shown (the data and methods stages, the tract outline map, the
    working-class tables) still run, exactly as written; they are only set not to print.
-   The script stops if any copied chunk differs from the original outside two planned
-   edits: a pointer in one map caption, and the line that tells the CPA loop which region
-   to show. `checks/code_identity.csv` lists every chunk and whether it is identical.
+   The script stops if any copied chunk differs from the original outside three planned
+   edits: a pointer in one map caption, one sentence of the land use table note, and the
+   line that tells the CPA loop which region to show. `checks/code_identity.csv` lists every chunk and whether it is identical.
 2. **Wording edits are listed, and none touches a number.** The definitions box and two
    Citywide paragraphs were reworded or shortened for this audience. Section 3 of the
    build script holds every edit, and `checks/text_edits.csv` shows the full report's
@@ -49,7 +49,7 @@ Current build (full report source at commit `1803f04`, knitted November 24, 2026
 | Compared with the full report | In this page | Identical |
 |---|---|---|
 | Tables | 32 | 32 |
-| Table cells and captions | 6,837 | 6,837 |
+| Table cells and captions | 6,837 | 6,837 (3 carry a planned wording edit) |
 | Sentences, captions, headings and control labels | 82 | 82 (6 carry a planned wording edit) |
 | Charts and web maps, by the data each is drawn from | 14 | 14 |
 | QA checks run | 258 | 258 in the full report's log with the same expected and observed values; 0 failed |
